@@ -1,0 +1,98 @@
+/* 1. butun p'lere stil verir */
+p {
+    color: brown; font-size: 20px;
+}
+
+/* 2. .header class'indaki elemetlere stil verir */
+.header {
+    padding: 30px; color: blueviolet;
+}
+
+/* 3. yalniz #parg idli elemente stil verir */
+#parg {
+background-color: aquamarine;
+}
+
+/* 4. hem .header hem .child1 ucun eyni stili verir */
+.header, .child1 {
+    font-family: Arial, Helvetica, sans-serif
+}
+
+/* 5. .parent icindeki p'lere stil verir */
+.parent > p {
+    font-weight: bold;
+}
+
+/* 6. .parentic indeki .child2 usagina stil verir */
+.parent .child2 {
+color: blue;
+}
+
+/* 7. butun elementlere stil verir */
+* {
+    padding: 10;
+}
+
+/* 8. type="text" olan input-a stil verir */
+input[type="text"] {
+    color: yellow;
+}
+
+/* 9. uzerine geldikde stil deyisir */
+input[type="text"]:hover {
+  background-color: #70c3ce;
+}
+  /* 10. link aktiv olduqda stil verir  */
+a:hover {
+    color: rgb(9, 252, 219);
+  }
+
+ /* 11. ilk li elementine stil verir */
+li:first-child {
+  font-weight: bold;
+}
+
+/* 12. son li elementine stil verir */
+li:last-child {
+    background-color: rgba(138, 107, 156, 0.5);
+}
+
+/* 13. .2ci elementin sonuna metn elave edir*/
+.parent > p::after {
+    content: " yazi"
+}
+
+/* 14. #parg id'li elementin evvelni yazi elave edir */
+#parg::before {
+    content: "ilk ";
+}
+
+/* 15. link aktiv olduqda stili deyisir */
+a:active {
+    color: rgb(155, 2, 2);
+}
+
+ /* 16. link daxil olduqda stili deyisir */
+ a:visited {
+    background-color: rgb(39, 0, 0);
+ }
+
+/* 17. li tipli elementlerin 1cisinin stilini deyisir */
+li:first-of-type {
+    color: rgb(3, 197, 132);
+}
+
+/* 18. li tipli elemenlerin sonuncusunun stilini deyisir */
+li:last-of-type {
+    color: rgb(230, 151, 164);
+}
+
+/* 19. li elementlerinin 2cisinin stilini deyisir */
+li:nth-of-type(2) {
+    color: orangered;
+}
+
+/* 20. icinde whatsapp sozu olan linkin stilini deyisir */
+a[href*="whatsapp"] {
+    color: red;
+}
